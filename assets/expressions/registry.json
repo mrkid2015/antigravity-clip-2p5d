@@ -1,0 +1,14 @@
+{"hero":"main","expressions":[
+{"name":"neutral","emotion":"neutral","intensity":1,"parts":{"eyes":"open","brows":"flat","mouth":"line"}},
+{"name":"happy","emotion":"happy","intensity":2,"parts":{"eyes":"arc","brows":"up","mouth":"smile"}},
+{"name":"surprised","emotion":"surprised","intensity":3,"parts":{"eyes":"wide","brows":"high","mouth":"o"}},
+{"name":"scared","emotion":"scared","intensity":3,"parts":{"eyes":"wide","brows":"slant_up","mouth":"wavy"}},
+{"name":"proud","emotion":"proud","intensity":2,"parts":{"eyes":"half","brows":"flat","mouth":"smirk"}},
+{"name":"sad","emotion":"sad","intensity":2,"parts":{"eyes":"down","brows":"slant_up","mouth":"frown"}},
+{"name":"determined","emotion":"determined","intensity":2,"parts":{"eyes":"narrow","brows":"slant_down","mouth":"flat"}},
+{"name":"curious","emotion":"curious","intensity":1,"parts":{"eyes":"open","brows":"one_up","mouth":"small_o"}},
+{"name":"excited","emotion":"excited","intensity":3,"parts":{"eyes":"star","brows":"high","mouth":"open_smile"}},
+{"name":"warm","emotion":"warm","intensity":1,"parts":{"eyes":"arc","brows":"soft","mouth":"gentle_smile"}},
+{"name":"about_to_sneeze","emotion":"about_to_sneeze","intensity":2,"parts":{"eyes":"squint","brows":"up","mouth":"open_inhale"}},
+{"name":"sneezing","emotion":"sneezing","intensity":3,"parts":{"eyes":"shut","brows":"down","mouth":"wide_open"}},
+{"name":"holding_in","emotion":"holding_in","intensity":2,"parts":{"eyes":"watery","brows":"up","mouth":"pressed"}}]}

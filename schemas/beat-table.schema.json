@@ -1,0 +1,132 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "BeatTable",
+ "type": "object",
+ "required": [
+  "premise",
+  "beats"
+ ],
+ "properties": {
+  "premise": {
+   "type": "string"
+  },
+  "duration_target_s": {
+   "type": "number"
+  },
+  "beats": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "line",
+     "keyword",
+     "subject",
+     "visual_verb",
+     "shot_size",
+     "camera_movement",
+     "emotion"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^B[0-9]{3}$"
+     },
+     "line": {
+      "type": "string"
+     },
+     "keyword": {
+      "type": "string"
+     },
+     "subject": {
+      "type": "string"
+     },
+     "visual_verb": {
+      "type": "string"
+     },
+     "shot_size": {
+      "enum": [
+       "aerial",
+       "extreme_wide",
+       "wide",
+       "medium",
+       "medium_close_up",
+       "close_up",
+       "extreme_close_up_insert",
+       "two_shot",
+       "over_the_shoulder",
+       "top_down",
+       "phone_pov",
+       "reaction",
+       "cutaway"
+      ]
+     },
+     "camera_angle": {
+      "enum": [
+       "eye_level",
+       "low",
+       "high",
+       "dutch",
+       "profile",
+       "three_quarter",
+       "top_down"
+      ]
+     },
+     "camera_movement": {
+      "enum": [
+       "static",
+       "push_in",
+       "pull_back",
+       "punch_in",
+       "pan",
+       "tilt",
+       "tracking",
+       "arc",
+       "crane",
+       "rack_focus",
+       "handheld"
+      ]
+     },
+     "easing": {
+      "enum": [
+       "ease_in_out",
+       "ease_out",
+       "ease_in",
+       "overshoot"
+      ]
+     },
+     "hit_point_s": {
+      "type": "number"
+     },
+     "hold_s": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2
+     },
+     "reaction": {
+      "type": "string"
+     },
+     "insert": {
+      "type": "string"
+     },
+     "emotion": {
+      "type": "string"
+     },
+     "sfx": {
+      "type": "string"
+     },
+     "open_loop": {
+      "type": "boolean"
+     },
+     "setup_id": {
+      "type": "string"
+     },
+     "payoff_of": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

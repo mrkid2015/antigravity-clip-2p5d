@@ -1,0 +1,6 @@
+{"$schema":"http://json-schema.org/draft-07/schema#","title":"Timeline","type":"object",
+"required":["fps","duration_s","cue_points"],
+"properties":{"fps":{"type":"number"},"duration_s":{"type":"number"},
+"cue_points":{"type":"array","items":{"type":"object","required":["beat_id","time_s"],
+"properties":{"beat_id":{"type":"string"},"time_s":{"type":"number"},"keyword":{"type":"string"}}}},
+"physics_events":{"type":"array"},"foley":{"type":"array"},"music_cues":{"type":"array"}}}

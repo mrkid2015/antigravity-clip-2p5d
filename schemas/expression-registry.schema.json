@@ -1,0 +1,61 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "ExpressionRegistry",
+ "type": "object",
+ "required": [
+  "hero",
+  "expressions"
+ ],
+ "properties": {
+  "hero": {
+   "type": "string"
+  },
+  "expressions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "emotion",
+     "parts"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "emotion": {
+      "type": "string"
+     },
+     "intensity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+     },
+     "parts": {
+      "type": "object",
+      "properties": {
+       "eyes": {
+        "type": "string"
+       },
+       "brows": {
+        "type": "string"
+       },
+       "mouth": {
+        "type": "string"
+       },
+       "cheeks": {
+        "type": "string"
+       }
+      }
+     },
+     "use_when": {
+      "type": "string"
+     },
+     "first_used_in": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

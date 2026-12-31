@@ -1,0 +1,4 @@
+{"$schema":"http://json-schema.org/draft-07/schema#","title":"Scene","type":"object",
+"required":["name","layers","lighting"],
+"properties":{"name":{"type":"string"},"layers":{"type":"array","items":{"type":"string"}},
+"lighting":{"type":"object"},"props":{"type":"array"},"camera_rig":{"type":"object"}}}

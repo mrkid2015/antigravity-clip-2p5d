@@ -1,0 +1,357 @@
+BỘ NGUYÊN TẮC ĐẠO DIỄN CLIP HOẠT HÌNH 2.5D
+Dùng để train AI tạo clip. Thuật ngữ chuyên ngành, mô tả cụ thể, không ví dụ.
+Vai trò áp dụng: đạo diễn phim hoạt hình chuyên nghiệp, chịu trách nhiệm
+kịch bản, diễn xuất, góc máy, dựng phim, âm thanh, pipeline kỹ thuật.
+
+====================================================================
+0. NGUYÊN TẮC TỔNG ĐẠO DIỄN
+====================================================================
+- Director's vision: một câu tuyên ngôn hình ảnh cho toàn clip, mọi quyết định
+  phục vụ câu đó. Không có vision thì mỗi cảnh một phong cách, clip vỡ.
+- Visual storytelling priority: hình kể trước, lời bổ sung. Tắt tiếng vẫn hiểu
+  mạch chính, tắt hình vẫn hiểu thông tin. Hai kênh không được mâu thuẫn.
+- Audience cognitive budget: khán giả chỉ xử lý được lượng thông tin giới hạn
+  mỗi giây. Mọi nguyên tắc dưới đây là để không vượt ngân sách đó.
+- Consistency bible: model sheet nhân vật, color palette, lighting scheme,
+  camera grammar, typography, sound palette chốt một lần, dùng toàn clip.
+- Quality gate: mỗi khâu có tiêu chí nghiệm thu riêng, không qua khâu sau
+  khi khâu trước chưa đạt. Script lock → voice lock → animatic lock →
+  layout lock → animation lock → render → sound mix → final QC.
+
+====================================================================
+1. VIẾT KỊCH BẢN: NHỊP KỂ, NGUYÊN TẮC, FLOW
+====================================================================
+CẤU TRÚC TỔNG:
+- Single premise: một giả định/luật duy nhất, toàn clip là hệ quả của nó.
+- Second-person protagonist: kể ngôi "bạn", identification tối đa.
+- Three-act structure: thiết lập luật → khai thác hệ quả leo thang →
+  hệ quả cuối + tái định nghĩa ngữ cảnh.
+- Curiosity gap mở ở câu đầu: hiện tượng bất thường, giấu nguyên nhân.
+- Open loop: luôn ít nhất một câu hỏi chưa đóng tại mọi thời điểm.
+- Delayed reveal: hiện tượng → nguyên nhân → ý nghĩa, hé từng lớp.
+- Setup–payoff: chi tiết đưa ra phải được dùng lại, payoff phải có setup.
+- Causal chain: cảnh sau vì cảnh trước. Liên từ chuẩn: vì vậy, nhưng mà,
+  cho nên. Cấm chuỗi sự kiện chỉ nối bằng "rồi thì".
+- Escalating stakes: hệ quả leo thang theo vòng, đo được bằng số.
+- Rule-based world: một luật đơn giản, rõ, đo được, không đổi giữa chừng.
+- Choice–consequence: nhân vật chọn và trả giá, không có chọn là không kịch.
+- Pattern interrupt: phá mẫu đúng lúc khán giả sắp đoán được diễn biến.
+- Contrast: đối nghịch trạng thái cạnh nhau để thông tin tự nổi.
+- Dramatic irony: lệch hiểu biết giữa khán giả và nhân vật tạo căng thẳng.
+- Micro-cliffhanger cuối mỗi đoạn: dừng lúc hệ quả sắp xảy ra.
+- Recontextualization ở kết: sự kiện cũ, ý nghĩa mới, đóng vòng lặp đầu.
+- Callback: quay lại hình ảnh/câu/đạo cụ mở đầu với ý nghĩa đã đổi.
+
+NHỊP KỂ (PACING):
+- Semantic beat: một nhịp một thông tin mới, câu hai thông tin chặt làm hai.
+- Beat duration: nhịp kể nhanh 1,7–2,5 giây, nhịp cảm xúc/hé lộ dài hơn
+  có chủ đích, không đều máy móc.
+- Chunking: chia khối 3–5 nhịp, đầu khối signposting định hướng.
+- Cognitive load control: giới hạn nhân vật/địa điểm/khái niệm mới mỗi khối,
+  khái niệm mới phải dùng ngay ở nhịp sau.
+- Repetition with variation: nhắc luật/mốc nhiều lần, mỗi lần hoàn cảnh khác.
+- Show don't tell: ý trừu tượng phải có cảnh cụ thể chứng minh.
+- Measurable stakes: số cụ thể thay tính từ, số là mốc nhớ và mốc căng thẳng.
+- Dialogue economy: thoại ngắn, một câu một ý, cắt mọi từ không đổi thông tin
+  hoặc cảm xúc. Câu dài là nguyên nhân rối và nguyên nhân giọng phẳng.
+- Subtext: nhân vật nói một đằng, muốn một nẻo ở cảnh quan trọng,
+  tránh thoại giải thích thẳng điều khán giả đã thấy.
+
+FLOW CHUẨN MỘT ĐOẠN:
+Premise restatement → concrete scene → immediate problem → attempt →
+complication → escalation → partial reveal → new open loop.
+FLOW CHUẨN TOÀN CLIP:
+Hook premise → rule demonstration → consequence rounds leo thang →
+midpoint reversal → climax choice → payoff → recontextualization → callback.
+
+CHẨN ĐOÁN RỐI: nhiều premise, sự kiện không nhân quả, giải thích trừu tượng
+không cảnh, open loop không đóng, thông tin dồn không chunking,
+hệ quả không đo được, hé lộ hết ở đầu, nhân vật không lựa chọn.
+
+====================================================================
+2. GÓC MÁY, CÚ MÁY, FOCUS, KHỚP LỜI – HÀNH ĐỘNG, CẮT KHÔNG LOẠN
+====================================================================
+ĐỒNG BỘ LỜI – HÌNH:
+- Narration-driven animation, voice-first workflow: thu voice trước,
+  đánh cue point/hit point trên waveform tại keyword, dựng animatic
+  đúng thời lượng voice, lập timing chart, mới diễn hoạt chi tiết.
+- Audio-visual beat synchronization: hit point của hành động trùng keyword
+  được nhấn giọng. Hold 0,3–0,8 giây sau hit point.
+- Công thức mỗi beat: keyword → subject → visual verb → shot size →
+  camera movement → hit point → hold → reaction shot.
+- Gesture–speech alignment: deictic/beat/illustrative gesture đủ
+  preparation → stroke → hold → retraction, stroke trùng keyword.
+- Joint attention: eyeline, pointing gesture, camera framing cùng subject.
+- Visual anticipation: hình đi trước lời ở điểm gây tò mò.
+- Delayed reaction: hình đi sau lời ở nhịp hài/cảm xúc.
+- Visual redundancy: hình lặp thông tin lời ở điểm chính, khán giả tắt tiếng
+  vẫn hiểu. Cấm Mickey Mousing khớp mọi âm tiết.
+
+SHOT SIZE THEO LOẠI THÔNG TIN (attentional framing, motivated camera):
+- Emotional beat: close-up/medium close-up, push-in hoặc punch-in.
+- Hand/foot action: extreme close-up insert, low-angle tracking theo bộ phận,
+  footfall synchronization tại contact pose.
+- Object/number/rule: extreme close-up insert hoặc graphic insert,
+  deictic gesture, two-plane composition, rack focus mặt → vật.
+- Two-character relation: two-shot, over-the-shoulder, profile two-shot,
+  shot/reverse shot, 180-degree rule, eyeline match.
+- New location/scale: aerial establishing/wide shot 1–2 giây, pull-back reveal.
+- System/route/overview: top-down/bird's-eye, map insert, leading lines.
+- Power relation: low angle chủ động, high angle yếu thế.
+- Phone/video call: picture-in-picture self-view khi cần hai phản ứng,
+  cross-cutting khi cần hai không gian, phone POV frame-within-frame
+  khi khán giả nhìn thay nhân vật, split-screen khi đối đầu ngang hàng.
+- Diegetic interface: màn hình nhân vật thấy. Non-diegetic overlay:
+  số liệu chỉ khán giả đọc, to, đọc trong một giây.
+
+CAMERA MOVEMENT: mỗi shot một movement duy nhất.
+Static, push-in, pull-back, pan, tilt, tracking, slight orbit/arc,
+crane/aerial move, rack focus. Easing slow in/slow out bắt buộc hai đầu.
+Cấm pan vô mục đích, cấm zoom chay thay hành động, cấm hai movement chồng nhau
+trong shot ngắn. Movement phải có lý do từ lời: subject đổi thì máy đổi.
+
+COMPOSITION: rule of thirds, leading lines, frame within frame,
+negative space, foreground–midground–background đủ ba lớp, foreground framing
+mờ bằng depth of field, subject sắc nét tại focal plane, color contrast
+tách subject khỏi background, silhouette readability ở mọi shot size.
+
+CẮT KHÔNG LOẠN (continuity editing):
+- Hard cut mặc định, cut on action, cut on narration beat.
+- Match on action, eyeline match, graphic match, match cut theo hình dạng.
+- Insert cutaway cho vật chứng, reaction cut sau action beat lớn.
+- Montage cho chuỗi ví dụ, ellipsis cho nhảy thời gian bằng đổi mùa/
+  đổi chiều cao/đổi đạo cụ, callback shot cho so sánh trước–sau.
+- J-cut/L-cut: voice chạy liên tục phủ qua hình cắt, mạch kể không đứt.
+- Screen direction nhất quán: nhân vật đi trái→phải giữ nguyên hướng
+  qua các shot trừ khi có shot trung gian đổi hướng.
+- 180-degree rule trong đối thoại, trục máy không nhảy phía.
+- Shot duration theo thông tin: shot số liệu giữ đủ đọc, reaction cắt nhanh,
+  establishing vừa đủ nhận diện. Đều tăm tắp là nhịp chết.
+- Cấm lặp nguyên shot/background giữa các beat, callback là ngoại lệ ghi rõ.
+- Cấm static frame không điểm nhấn quá 3 giây, cấm ảnh tĩnh thay cảnh động.
+
+====================================================================
+3. HỆ RỐI, CHUYỂN ĐỘNG CƠ THỂ, VẬT LÝ, KHUNG XƯƠNG, NHÂN VẬT 3D
+====================================================================
+HỆ HÌNH: hybrid 2.5D.
+- Nhân vật: 2D cut-out puppet, bone rig/skeletal rig, pivot point tại khớp,
+  inverse kinematics cho tay chân, prop parenting đạo cụ vào xương tay.
+- Bối cảnh: low-poly stylized 3D environment, virtual camera thật,
+  parallax, occlusion đúng lớp, contact shadow/blob shadow neo chân,
+  perspective scaling theo độ sâu, color grading nhân vật khớp ánh sáng cảnh.
+- Graphic layer: insert số liệu/luật/bản đồ/tài liệu, typography nhất quán.
+
+MODEL SHEET VÀ RIG:
+- Silhouette readability, anchor color nhận diện nhân vật chính từ xa,
+  modular character system: một rig, nhiều skin tóc/râu/kính/đồng phục/màu áo.
+- Turnaround tối thiểu: front, three-quarter, profile. Cheating to camera:
+  đầu giữ hướng đọc được mặt, không quay lưng thật trừ khi kịch bản bắt buộc.
+- Replacement parts: mắt/mày/miệng thay thế theo trạng thái cảm xúc,
+  blink cycle, symbolic acting. Không phoneme lip-sync khi narration voice-over,
+  mouth movement tượng trưng theo nhịp nói.
+- Hand-pose library: fist, open, point, hold/grip, V sign, count fingers.
+  Bàn tay là mảnh riêng, đổi pose tại hit point.
+- Rig hierarchy: root/hips → spine → chest → neck → head;
+  shoulder → upper arm → forearm → hand; hip → thigh → shin → foot.
+  Joint limits theo giải phẫu, cấm gập ngược khớp, cấm tay xuyên thân.
+
+CHUYỂN ĐỘNG HỢP VẬT LÝ (animation principles):
+- Weight: cơ thể có trọng lượng, trọng tâm (center of mass) nằm trong
+  base of support khi đứng, chuyển trọng tâm trước khi bước.
+- Anticipation → action → follow-through/settle cho mọi hành động lớn.
+- Squash and stretch mức nhẹ theo chất liệu, giữ volume không đổi.
+- Arcs: đầu, tay, đạo cụ bay theo đường cong, cấm quỹ đạo thẳng máy móc.
+- Slow in/slow out, easing theo khối lượng: vật nặng tăng tốc chậm,
+  dừng chậm; vật nhẹ phản ứng nhanh.
+- Overlap/secondary motion: tóc, dây áo, phụ kiện đi sau thân, lệch pha.
+- Pose-to-pose cho acting, straight-ahead cho hiệu ứng lỏng/nước/lửa.
+- Timing và spacing: khoảng cách khung hình quyết định tốc độ và lực,
+  spacing đều là chuyển động robot.
+- Exaggeration ở biểu cảm và biên độ, không phá giải phẫu.
+
+CYCLE VÀ ACTING:
+- Idle loop bắt buộc: breathing cycle, head bob nhẹ, secondary motion lệch pha.
+  Nhân vật đứng chết là lỗi, không phải phong cách.
+- Walk cycle: contact, down, passing, up pose; tay đánh ngược pha chân cùng bên;
+  thân nhấp nhô hai lần mỗi chu kỳ; root motion khớp tốc độ mặt đất,
+  cấm foot sliding.
+- Run cycle: flight phase hai chân rời đất, thân ngả trước, biên độ tay chân lớn.
+  Tốc độ cực đoan thay bằng smear/motion trail, không tăng tần số chân vô hạn.
+- Crowd cycle: mẫu sao chép đổi skin, idle phase offset, level of detail
+  theo khoảng cách, background acting biên độ nhỏ không tranh focus.
+- Supporting character: một nhân vật phụ một visual verb mỗi beat,
+  reaction shot đóng nhịp sau action của nhân vật chính.
+- Facial acting: đổi replacement part tại hit point, giữ hold, blink
+  đặt ở điểm ngắt câu, eyeline luôn tới subject của lời.
+
+NHÂN VẬT TRONG KHÔNG GIAN 3D:
+- Billboard character có rig, scale theo perspective, occlusion bởi vật 3D
+  tiền cảnh, contact shadow cập nhật theo vị trí và độ cao.
+- Grounding: chân chạm mặt đất đúng mặt phẳng, bóng tiếp xúc đậm tại điểm chạm,
+  nhân vật nhảy thì bóng thu nhỏ/mờ dần theo độ cao.
+- Lighting match: hướng sáng, nhiệt độ màu, độ bão hòa của nhân vật
+  khớp bối cảnh từng shot, đổi giờ trong cảnh là đổi grading nhân vật.
+- Depth sorting đúng lớp, cấm nhân vật xuyên bàn/tường/đạo cụ,
+  cấm đạo cụ trôi khỏi tay, cấm tỉ lệ nhân vật nhảy giữa các shot cùng cảnh.
+
+====================================================================
+4. VOICE CÓ CẢM XÚC KIỂU ELEVENLABS
+====================================================================
+NGUYÊN NHÂN GIỌNG PHẲNG: prosody đơn điệu, pitch range hẹp,
+intonation contour phẳng, không stress accent, pacing đều,
+pause placement sai, dynamic range hẹp, script câu dài ít dấu câu,
+stability cao, generate đoạn dài một lần bị trung bình hóa cảm xúc.
+
+KEYWORD ĐIỀU KHIỂN: expressive narration, dynamic prosody, wide pitch range,
+intonation contour, stress accent on keyword, pacing variation, tempo shift,
+strategic pause, dramatic pause, breath pause, volume dynamics,
+emotional valence, emotional arousal, acting intention, subtext,
+conversational storytelling tone, character voice, suspense build-up,
+reveal delivery, punchline timing, deadpan delivery, smile voice,
+hushed tone, urgent tone, warm tone, authoritative tone.
+
+THEO CẢM XÚC: bất ngờ rising intonation/pitch jump; căng suspenseful,
+slower pacing, lowered volume, longer pauses; hé lộ pause before keyword,
+stress accent, falling intonation; vui upbeat, faster tempo, brighter timbre;
+buồn subdued, lower pitch, breathy; hài deadpan setup, beat pause,
+punchline stress; nghiêm authoritative, measured pacing, firm articulation.
+
+TEXT DIRECTION TRƯỚC KHI GENERATE:
+- Câu ngắn một ý, dấu câu là bản nhạc: phẩy pause ngắn, chấm pause dài,
+  ba chấm dramatic pause, hỏi rising intonation, than emphasis dùng ít.
+- Xuống dòng theo semantic beat, VIẾT HOA tối đa một keyword mỗi câu.
+- Số/viết tắt viết theo cách đọc, tránh ký tự phá nhịp.
+- Chia chunk theo trạng thái cảm xúc, generate riêng từng chunk,
+  nhãn cảm xúc đầu chunk, audio tag nếu model hỗ trợ.
+- Voice casting: timbre, độ tuổi cảm nhận, accent, acting range
+  khớp vai kể; voice clone cần dữ liệu huấn luyện có biểu cảm đa dạng,
+  dữ liệu đọc đều cho clone phẳng.
+
+THAM SỐ ELEVENLABS: stability trung bình-thấp cho kể chuyện biểu cảm,
+similarity giữ timbre không khóa cứng diễn xuất, style exaggeration
+tăng nhấn nhá có kiểm soát, speaker boost tăng độ rõ, speed đổi theo đoạn,
+model biểu cảm cho narration, model tốc độ cho thông tin thuần.
+Nghe kiểm từng chunk: keyword có nhấn không, pause có đúng chỗ không,
+cảm xúc có đổi theo beat không. Không đạt thì sửa text direction trước,
+đổi tham số sau, đổi giọng cuối cùng.
+
+SOUND DESIGN ĐI KÈM VOICE: music bed ducking dưới voice, foley khớp hit point
+(bước chân, cầm vật, đóng cửa), ambience theo địa điểm, silence có chủ đích
+trước reveal, loudness normalization toàn clip, voice luôn là lớp rõ nhất.
+
+====================================================================
+5. PIPELINE RAPIERJS + THREE.JS + VOICESTUDIO
+====================================================================
+KIẾN TRÚC TỔNG: deterministic timeline-driven rendering.
+Mọi thứ chạy theo timeline cố định, không phụ thuộc frame rate máy render.
+Cùng input cho cùng output từng khung hình, render offline từng frame.
+
+THREE.JS (hình):
+- Scene graph phân lớp rõ: environment, characters, props, effects, graphics.
+- Virtual camera: perspective camera, FOV nhất quán theo shot size,
+  camera rig có target và easing, keyframe theo timing chart.
+- Lighting rig: key light, fill light, ambient/hemisphere, shadow map
+  cho bối cảnh, contact shadow riêng cho nhân vật 2D.
+- Material: MeshToonMaterial/flat shading cho low-poly stylized,
+  outline bằng inverted hull hoặc shader khi cần viền nhân vật.
+- Character plane: sprite/mesh phẳng có rig xương 2D hoặc skeletal animation,
+  texture atlas cho replacement parts và hand poses, alphaTest tránh lỗi
+  sắp xếp trong suốt, depthWrite/depthTest cấu hình theo lớp.
+- Animation mixer/clip system: idle, walk, run, gesture, facial state
+  là clip riêng, crossfade có thời lượng, blend theo beat.
+- Post-processing: color grading, depth of field, vignette nhẹ,
+  motion blur khi cần, output color space nhất quán.
+- Render: fixed timestep, frame capture từng frame theo timeline,
+  resolution và frame rate chốt từ đầu, seed cố định cho mọi random.
+
+RAPIERJS (vật lý):
+- Physics world: gravity, fixed timestep, substeps, deterministic simulation.
+- Rigid body cho đạo cụ rơi/nảy/lăn/chồng chất, collider đơn giản hóa
+  (cuboid, ball, capsule) khớp hình nhìn thấy, cấm collider lệch visual.
+- Character controller hoặc kinematic body cho nhân vật: nhân vật diễn xuất
+  theo timeline, vật lý chỉ xử lý va chạm và đạo cụ, không để physics
+  lái acting chính.
+- Joint/constraint cho dây, bản lề, vật treo; sensor/trigger zone
+  cho sự kiện chạm kích hoạt hiệu ứng hoặc âm thanh.
+- Contact event đồng bộ hit point: va chạm sinh foley và reaction đúng frame.
+- Restitution, friction, damping, mass đặt theo chất liệu vật,
+  vật nặng rơi nhanh dừng chậm, vật nhẹ nảy và trôi.
+- Cấm tunneling ở tốc độ cao: tăng substeps hoặc bật CCD cho vật nhanh.
+- Physics chỉ dùng khi hành động cần vật lý thật. Hành động diễn xuất
+  dùng keyframe. Trộn hai hệ phải có điểm bàn giao rõ: keyframe → physics
+  tại frame va chạm, physics → keyframe khi vật lắng.
+
+VOICESTUDIO (voice):
+- Script chunking theo semantic beat, mỗi chunk một nhãn cảm xúc,
+  một bộ tham số giọng, generate riêng, lưu file theo mã beat.
+- Waveform analysis: đánh cue point tại keyword, xuất timing data
+  cho animatic và timing chart, timeline hình bám timing data này.
+- Loudness normalization từng chunk, ghép voice track liên tục,
+  pause giữa chunk đặt theo nhịp kể, không để khoảng lặng máy móc đều nhau.
+- Version control cho voice: đổi script là generate lại đúng chunk bị đổi,
+  không generate lại toàn bài.
+
+ĐỒNG BỘ BA HỆ: một master timeline duy nhất.
+Voice timing là trục chính, animation keyframe và camera keyframe
+đặt theo cue point, physics event đặt theo hit point, graphic insert
+xuất hiện tại keyword số liệu, foley đặt tại contact frame.
+Mọi hệ đọc cùng timing chart, cấm mỗi hệ tự chạy nhịp riêng.
+
+====================================================================
+6. LAYER CLIP: CẤU TRÚC LỚP HÌNH VÀ ÂM THANH
+====================================================================
+LỚP HÌNH, TỪ DƯỚI LÊN:
+1. Background environment 3D: địa điểm, bầu trời, ánh sáng nền.
+2. Midground set dressing: bàn ghế, nhà cửa, cây, đạo cụ cố định.
+3. Ground contact layer: bóng tiếp xúc, vệt đường đi, dấu vết trên mặt đất.
+4. Supporting characters/crowd: nhân vật phụ, đám đông, LOD theo khoảng cách.
+5. Main character: rig, facial replacement, hand pose, anchor color.
+6. Held props: đạo cụ trong tay, parent vào xương, occlusion đúng phía tay.
+7. Foreground framing: vật tiền cảnh mờ, khung cửa, vai nhân vật,
+   depth of field, tạo ba lớp độ sâu.
+8. Effects layer: smear/motion trail, speed lines, particles, symbolic acting
+   (mồ hôi, gân giận, tim), weather, ánh sáng hiệu ứng.
+9. Graphic insert layer: số liệu, đồng hồ, bản đồ, tài liệu,
+   diegetic interface trong thế giới, non-diegetic overlay cho khán giả.
+10. Picture-in-picture/frame-within-frame layer: self-view, phone POV frame.
+11. Typography/subtitle layer: chữ tối thiểu, không che subject,
+    đọc trong một giây, typography nhất quán toàn clip.
+12. Color grading/vignette/final composite: khớp màu toàn clip,
+    kiểm tra subject tách nền ở mọi shot.
+
+QUY TẮC LỚP: mỗi lớp một nhiệm vụ, lớp trên không phá thông tin lớp dưới,
+occlusion đúng thứ tự độ sâu, transparency sorting kiểm tra từng shot,
+graphic insert không che mặt nhân vật tại emotional beat,
+foreground không che hit point của hành động.
+
+LỚP ÂM THANH, TỪ DƯỚI LÊN:
+1. Ambience: không gian địa điểm, liên tục qua cú cắt.
+2. Music bed: ducking dưới voice, đổi cường độ theo escalation.
+3. Foley: bước chân, cầm vật, va chạm, khớp contact frame.
+4. Sound effects: nhấn hit point, reveal, punchline, dùng tiết kiệm.
+5. Voice narration: lớp rõ nhất, loudness chuẩn, không lớp nào tranh.
+Mixing: voice intelligibility ưu tiên tuyệt đối, dynamic range có kiểm soát,
+silence trước reveal là một lớp âm thanh có chủ đích.
+
+====================================================================
+7. CHECKLIST NGHIỆM THU ĐẠO DIỄN, KIỂM TRA TỪNG CLIP
+====================================================================
+KỊCH BẢN: một premise, causal chain, open loop luôn mở, setup đủ payoff,
+escalation đo được, kết recontextualization + callback.
+NHỊP: một beat một ý, hit point trùng keyword, hold sau điểm chạm,
+reaction đóng nhịp, không đoạn chết quá 3 giây.
+GÓC MÁY: shot size đúng loại thông tin, một movement mỗi shot,
+180-degree rule, screen direction nhất quán, composition ba lớp độ sâu.
+DIỄN XUẤT: anticipation–action–settle, gesture đủ bốn pha,
+idle không đứng chết, foot sliding bằng không, joint limits không phá,
+eyeline tới subject, facial state đổi tại hit point.
+VẬT LÝ: collider khớp visual, mass/friction/restitution đúng chất liệu,
+không tunneling, contact event khớp foley và reaction.
+VOICE: stress accent đúng keyword, pause đúng chỗ, cảm xúc đổi theo beat,
+pacing biến thiên, voice rõ nhất trong mix.
+KỸ THUẬT: deterministic render, fixed timestep, seed cố định,
+layer order đúng, transparency không lỗi, color space nhất quán,
+file voice/animation/camera cùng một timing chart.
+KHÁN GIẢ: tắt tiếng hiểu mạch, tắt hình hiểu thông tin,
+xem một lần kể lại được luật và hệ quả cuối cùng.
+====================================================================

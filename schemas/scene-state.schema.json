@@ -1,0 +1,73 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "SceneState",
+ "type": "object",
+ "required": [
+  "beat_id",
+  "ground_y",
+  "characters"
+ ],
+ "properties": {
+  "beat_id": {
+   "type": "string"
+  },
+  "ground_y": {
+   "type": "number"
+  },
+  "characters": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "x",
+     "feet_y",
+     "height"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "x": {
+      "type": "number"
+     },
+     "feet_y": {
+      "type": "number"
+     },
+     "height": {
+      "type": "number"
+     },
+     "airborne": {
+      "type": "boolean"
+     },
+     "contact_shadow": {
+      "type": "boolean"
+     },
+     "expression": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "props": {
+   "type": "array"
+  },
+  "effects": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "covers_face": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}

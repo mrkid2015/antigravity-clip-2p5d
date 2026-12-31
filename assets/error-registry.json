@@ -1,0 +1,36 @@
+{
+ "rules": [
+  {
+   "id": "E001",
+   "error": "Nhân vật lơ lửng trên mặt đất",
+   "prevention": "feet_y bằng ground_y hoặc airborne=true kèm bóng tiếp xúc thu nhỏ theo độ cao",
+   "check": "check_scene_physics.py",
+   "first_seen": "user rule 2026-12-30",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "E002",
+   "error": "Effect hắt xì vào không trung, không nguồn, che mặt, mất ở lần lặp",
+   "prevention": "Mọi effect có source rõ, không che mặt, lặp lại nhất quán mỗi lần hành động",
+   "check": "check_scene_physics.py",
+   "first_seen": "user rule 2026-12-30",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "E003",
+   "error": "Nói cao hơn vật tham chiếu nhưng hình không cao hơn",
+   "prevention": "Scale claim phải đọc được bằng mắt so với vật tham chiếu trong khung",
+   "check": "check_scene_physics.py",
+   "first_seen": "tutorial fbTZ6a1TbUQ",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "E004",
+   "error": "Nhân vật đứng chết giữa hai hành động",
+   "prevention": "Idle loop bắt buộc: thở, nhún đầu, secondary motion lệch pha",
+   "check": "visual checklist + error-catalog",
+   "first_seen": "user rule",
+   "date": "2026-12-30"
+  }
+ ]
+}
